@@ -1,0 +1,40 @@
+@import url("../../.cache/wal/colors.css");
+
+window {
+    margin: 0px;
+    border: 2px solid @color4; /* Dynamic wallpaper accent color */
+    
+    /* FIX: Force a solid dark slate backdrop, ignoring Pywal's transparency */
+    background-color: #1e222a; 
+    
+    font-family: "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 14px;
+    border-radius: 12px;
+}
+
+#input {
+    margin: 10px;
+    border: none;
+    border-radius: 6px;
+    
+    /* FIX: Use a slightly lighter solid color for the search box input */
+    background-color: #282c34; 
+    color: @color7;
+    padding: 8px;
+}
+
+#entry {
+    padding: 8px;
+    margin: 2px 10px;
+}
+
+#entry:selected {
+    background-color: @color4; /* Dynamic color highlights selection */
+    border-radius: 6px;
+}
+
+#text:selected {
+    color: #1e222a; /* Changes selected text back to solid dark for contrast */
+    font-weight: bold;
+}
+

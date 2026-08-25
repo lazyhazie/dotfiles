@@ -1,0 +1,39 @@
+@import url("colors.css");
+
+* {
+    font-family: "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 13px;
+    border: none;
+    border-radius: 0;
+}
+
+window#waybar {
+    /* Hardcode a solid dark slate background so it never crashes or turns invisible */
+    background-color: #1e222a; 
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    
+    /* Use Pywal color7 (usually white/light grey) for the general text */
+    color: @color7; 
+}
+
+#workspaces button {
+    padding: 0 10px;
+    color: #707880;
+}
+
+#workspaces button.active {
+    /* Use Pywal color4 (your wallpaper's primary accent) for the active tab */
+    color: @color4;
+    font-weight: bold;
+}
+
+#window, #tray, #clock {
+    padding: 0 15px;
+}
+
+#clock {
+    /* Match the clock to your dynamic wallpaper accent */
+    color: @color4;
+}
+

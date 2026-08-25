@@ -1,0 +1,13 @@
+#!/bin/bash
+# 1. Set the background smoothly via swww
+swww img "$1" --transition-type center --transition-fps 144
+
+# 2. Run Pywal to extract colors
+wal -i "$1" -n -q
+
+# 3. Copy Pywal's dedicated, clean Waybar stylesheet to your config
+cp ~/.cache/wal/colors-waybar.css ~/.config/waybar/colors.css
+
+# 4. Reload your Waybar styles live
+killall -SIGUSR2 waybar
+
